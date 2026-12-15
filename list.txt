@@ -8,3 +8,4 @@ mehl
 weizenbier
 schokolade
 weiße schokolade
+erdbeeren
