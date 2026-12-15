@@ -1,4 +1,4 @@
-erdbeere
+zitrone
 orange
 banane
 butter
@@ -8,3 +8,4 @@ bier
 mehl
 weizenbier
 schokolade
+weiße schokolade
