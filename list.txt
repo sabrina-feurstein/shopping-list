@@ -1,3 +1,5 @@
+apfel
+banane
 butter
 milch
 eier
